@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grace Gala | Portfolio</title>
+  <meta name="description" content="Grace Gala's portfolio for BATECH 189: simple, accessible, and responsive.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Grace Gala</a>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li><a aria-current="page" href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap flow">
+    <section class="hero grid">
+      <div class="hero-text flow">
+        <h1 class="eyebrow">Hi, I’m <mark>Grace</mark>.</h1>
+        <p>I’m a BAS Digital Marketing student learning HTML &amp; CSS. This is my final portfolio for BATECH 189—clean and accessible. It pulls together the projects I built this quarter, including a Seattle landmarks page and an illustrated Alice-in-Wonderland story page.</p>
+        <ul class="checks">
+          <li>Semantic HTML and clear heading hierarchy</li>
+          <li>Keyboard-friendly nav, visible focus rings, and a skip link</li>
+          <li>Alt text on images and <code>lang="en"</code> set for assistive tech</li>
+        </ul>
+      </div>
+      <figure class="hero-photo">
+        <img src="img/profile.jpg" alt="Photo of Grace Gala smiling on a wooded path" width="320" height="320">
+        
+      </figure>
+    </section>
+
+    <section class="flow">
+      <h2>Featured work</h2>
+      <div class="card-grid">
+        <article class="card">
+  <a class="card-link" href="projects.html#seattle">
+    <img src="img/seattle.jpg" alt="Seattle skyline with Space Needle at sunset">
+    <div class="card-body">
+      <h3 class="card-title">Seattle Project</h3>
+      <p class="card-meta">Multi‑section layout & internal nav</p>
+      <span class="btn">Open live site</span>
+    </div>
+  </a>
+</article><article class="card">
+          <img src="img/alice.jpg" alt="Public‑domain illustration of Alice growing inside a small room">
+          <div class="card-body">
+            <h3 class="card-title">Alice E‑Book</h3>
+            <p>Classic text set as a responsive, readable e‑book with figure captions.</p>
+            <p class="actions">
+              <a class="btn" href="https://graceegala.github.io/alice-ebook/" target="_blank" rel="noopener">Open live site</a>
+              <a class="link" href="projects.html#alice">Details</a>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Grace Gala • <a href="mailto:grace.gala@bellevuecollege.edu">grace.gala@bellevuecollege.edu</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

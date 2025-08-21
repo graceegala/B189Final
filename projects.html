@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Grace Gala</title>
+  <meta name="description" content="Project gallery for Grace Gala's BATECH 189 portfolio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Grace Gala</a>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a aria-current="page" href="projects.html">Projects</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap flow">
+    <h1>Projects</h1>
+
+    <article id="seattle" class="project flow">
+      <header class="flow-s">
+        <h2>Seattle Project</h2>
+        <p class="meta">Skills: semantic HTML, CSS layout, internal navigation</p>
+      </header>
+      <figure>
+        <img src="img/seattle.jpg" alt="Seattle skyline at sunset with the Space Needle">
+        <figcaption>Seattle landmarks and sections page.</figcaption>
+      </figure>
+      <p>A multi‑section page that organizes content with semantic sections, headings, lists, and internal links. Styling is kept consistent across sections with a single external stylesheet.</p>
+      <p><a class="btn" href="https://graceegala.github.io/SeattleProject/" target="_blank" rel="noopener">Open live site</a></p>
+    </article>
+
+    <hr>
+
+    <article id="alice" class="project flow">
+      <header class="flow-s">
+        <h2>Alice E‑Book</h2>
+        <p class="meta">Skills: typography, figures/captions, accessible images</p>
+      </header>
+      <figure>
+        <img src="img/alice.jpg" alt="Illustration of Alice growing large inside a small room">
+        <figcaption>Public‑domain John Tenniel illustration.</figcaption>
+      </figure>
+      <p>A responsive e‑book adaptation of <em>Alice’s Adventures in Wonderland</em>, with readable line‑length, proper figure markup, and mobile‑friendly layout.</p>
+      <p><a class="btn" href="https://graceegala.github.io/alice-ebook/" target="_blank" rel="noopener">Open live site</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Grace Gala • <a href="mailto:grace.gala@bellevuecollege.edu">grace.gala@bellevuecollege.edu</a></p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
